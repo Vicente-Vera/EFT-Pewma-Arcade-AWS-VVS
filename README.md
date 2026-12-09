@@ -20,3 +20,5 @@ Arquitectura de tres capas desplegada en AWS (us-east-1) para el lanzamiento de 
 *   `README.md`: Este archivo.
 *   `user-data.sh`: Script de arranque de las instancias EC2.
 *   `diagrama.png`: Diagrama de arquitectura de la plataforma.
+*   `Informe Pewma Games VVS.docx`: Informe completo.
+
