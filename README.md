@@ -1,7 +1,9 @@
 # EFT-Pewma-Arcade-AWS-VVS - Plataforma Pewma Games 1.0
 
 **Estudiante:** Vicente Vera Soto
+
 **Prefijo de Recursos:** `vvs`
+
 **Asignatura:** CCY0010 Soluciones Cloud
 
 ## Descripción de la Plataforma
